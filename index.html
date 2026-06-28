@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager - Intern Assignment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app-container">
+    <header class="app-header">
+      <h1>Task Manager</h1>
+      <p>Manage your production workflows in real-time.</p>
+    </header>
+
+    <!-- Task Input Form -->
+    <form id="todo-form" class="todo-input-group">
+      <input 
+        type="text" 
+        id="todo-input" 
+        placeholder="Add a new task..." 
+        required 
+        autocomplete="off"
+        maxlength="100"
+      >
+      <button type="submit" class="btn-add">Add Task</button>
+    </form>
+
+    <!-- Filter Control Board -->
+    <div class="filter-controls">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+      <span id="items-left" class="counter">0 tasks remaining</span>
+    </div>
+
+    <!-- Dynamic Task Node Entry List -->
+    <ul id="todo-list" class="todo-list">
+      <!-- JavaScript inserts dynamic list items here -->
+    </ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
